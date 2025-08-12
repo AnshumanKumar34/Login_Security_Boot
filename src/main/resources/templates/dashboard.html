@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+	<head>
+	    <title>Dashboard</title>
+	    <link th:href="@{/css/style.css}" rel="stylesheet" />
+	</head>
+
+	<body>
+	<div class="container">
+	    <h2>Welcome, <span th:text="${username}"></span>!</h2>
+		<form th:action="@{/logout}" method="post" style="display:inline;">
+		    <button type="submit" class="logout-link" style="background:none; border:none; color:#4CAF50; cursor:pointer; font-weight:bold; padding:0;">
+		        Logout
+		    </button>
+		</form>
+
+	</div>
+	</body>
+
+</html>
